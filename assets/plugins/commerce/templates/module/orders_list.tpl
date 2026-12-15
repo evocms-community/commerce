@@ -79,8 +79,8 @@
         </div>
     </div>
 
-    <script src="https://cdn.jsdelivr.net/momentjs/latest/moment.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.min.js"></script>
+    <script src="../assets/plugins/commerce/js/moment.min.js"></script>
+    <script src="../assets/plugins/commerce/js/daterangepicker.min.js"></script>
     <script>
         var _dpl = {
             applyLabel:       '<?= htmlentities($lang['dp.apply_label']) ?>',
